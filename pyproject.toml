@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "entityres"
+version = "0.1.0"
+description = "Rule + similarity entity matching with match/review/no-match bands, clustering and precision/recall (offline, stdlib only)."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[tool.setuptools]
+packages = ["entityres"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
